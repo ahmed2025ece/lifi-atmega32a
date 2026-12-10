@@ -3,7 +3,7 @@
 One-way optical wireless link that sends ASCII text from a PC to a 16x2 LCD using a 650 nm laser, On-Off Keying (OOK) and UART at 2400 baud.
 
 <p>
-  <img src="media/prototype.png" alt="Assembled prototype" width="320">
+  <img src="media/LiFi.png" alt="Assembled prototype" width="320">
   <img src="media/lcd-output.jpeg" alt="Received text on the LCD" width="320">
 </p>
 
