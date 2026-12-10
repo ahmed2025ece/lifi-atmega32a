@@ -11,7 +11,8 @@ One-way optical wireless link that sends ASCII text from a PC to a 16x2 LCD usin
 
 Built and tested on real hardware.
 
-<!-- VIDEO: drag the video file onto this line in the GitHub editor -->
+https://github.com/user-attachments/assets/3280756e-3334-48f6-bc4e-3bc07ee5292e
+
 
 ## Signal path
 
